@@ -1,0 +1,54 @@
+{%load static%}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="{%static 'main.css'%}">
+</head>
+
+<body>
+
+    <h2 style="text-align: center;">Book Library</h2>
+    <table>
+        <tr>
+            <th>Book Name</th>
+            <th>Author</th>
+            <th>Published Date</th>
+            <th>Rate</th>
+            <th>Edit</th>
+            <th>Delete</th>
+        </tr>
+
+        {%for book in books%}
+
+        <tr>
+            <td>{{book.book_name}}</td>
+            <td>{{book.author}}</td>
+            <td>{{book.pub_date}}</td>
+            <td>{{book.rate}}</td>
+            <td>
+                <a href="{% url 'edit' book.id %}">Edit</a>
+            </td>
+            <td>
+                <a href="{% url 'delete' book.id %}" class="btn btn-danger">Delete</a>
+            </td>
+
+
+        </tr>
+        {%endfor%}
+
+    </table>
+
+
+
+    <a href="{%url 'logout'%}" class="btn btn-danger">LogOut</a>
+    <a href="{%url 'add'%}">Add</a>
+
+</body>
+</body>
+
+</html>

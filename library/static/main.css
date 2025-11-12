@@ -1,0 +1,134 @@
+/* ----- Reset & Base ----- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #4A90E2, #50E3C2);
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* ----- Heading ----- */
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #fff;
+    margin-bottom: 2rem;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+/* ----- Table Container ----- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* ----- Table Head ----- */
+th, td {
+    padding: 15px 20px;
+    text-align: left;
+}
+
+th {
+    background-color: #1A73E8;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* ----- Table Rows ----- */
+tr:nth-child(even) {
+    background-color: rgba(240, 240, 240, 0.9);
+}
+
+tr:hover {
+    background-color: rgba(74, 144, 226, 0.2);
+    transition: background-color 0.3s;
+}
+
+/* ----- Links in Table ----- */
+a {
+    color: #1A73E8;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #145DA0;
+}
+
+/* ----- Buttons ----- */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 15px 10px 0 0;
+    background-color: #1A73E8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s;
+    text-decoration: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.btn:hover {
+    background-color: #145DA0;
+    transform: translateY(-2px);
+}
+
+.btn-danger {
+    background-color: #E74C3C;
+}
+
+.btn-danger:hover {
+    background-color: #C0392B;
+}
+
+/* ----- Responsive Table ----- */
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead tr {
+        display: none;
+    }
+
+    tr {
+        margin-bottom: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        padding: 10px;
+        background-color: rgba(255,255,255,0.95);
+    }
+
+    td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 15px;
+        width: 45%;
+        font-weight: 600;
+        text-align: left;
+        color: #1A73E8;
+    }
+}

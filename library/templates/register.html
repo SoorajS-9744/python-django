@@ -1,0 +1,32 @@
+{%load static%}
+
+<link rel="stylesheet" href="{%static 'reg style.css'%}">
+
+<div class="register-box">
+    <h2>Register</h2>
+
+    {%for message in messages%}
+    {{message}}
+    {% endfor %}
+
+    <form action="#" method="post">
+        {%csrf_token%}
+        <label for="username">User Name</label>
+        <input type="text" id="username" name="username" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+
+        <label for="confirm_password">Confirm Password</label>
+        <input type="password" id="confirm_password" name="confirm_password" required>
+
+        <input type="submit" value="Register">
+    </form>
+
+    <div class="login-link">
+        Already have an account? <a href="{% url 'hom'%}">Login here</a>
+    </div>
+</div>

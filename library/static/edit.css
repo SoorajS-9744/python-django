@@ -1,0 +1,119 @@
+/* 🌈 Background gradient */
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #74ABE2, #5563DE, #C86DD7);
+    background-size: 300% 300%;
+    animation: gradientMove 10s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* 🎞 Gradient animation */
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* 📦 Card container */
+.container {
+    background-color: #ffffffcc;
+    backdrop-filter: blur(6px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    width: 400px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+/* 🏷️ Heading */
+h2 {
+    color: #2b2b2b;
+    margin-bottom: 250px;
+    font-size: 26px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* 📝 Form Fields */
+form p {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: 600;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #6A5ACD;
+    box-shadow: 0 0 8px rgba(106, 90, 205, 0.6);
+    outline: none;
+}
+
+/* 💾 Save button */
+.btn {
+    background: linear-gradient(135deg, #42a5f5, #478ed1);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(66, 165, 245, 0.4);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #5c6bc0, #42a5f5);
+    box-shadow: 0 8px 20px rgba(66, 165, 245, 0.6);
+    transform: scale(1.05);
+}
+
+/* 🔙 Back link */
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    color: #2e64ff;
+    text-shadow: 0 0 5px rgba(46, 100, 255, 0.5);
+}
